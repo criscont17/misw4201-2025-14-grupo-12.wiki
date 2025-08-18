@@ -11,5 +11,9 @@
 
 ### Descripción del proyecto
 
-Descripción del proyecto
+MediSupply: Optimización de la cadena de suministros médicos
+
+MediSupply es una empresa multinacional, que tiene presencia en Colombia, Perú, Ecuador y México,
+dedicada a la distribución de insumos médicos, medicamentos de alta complejidad y equipos biomédicos
+a instituciones de salud en América Latina.
 
