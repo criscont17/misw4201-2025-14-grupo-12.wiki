@@ -12,7 +12,8 @@
 | [ASR018](ASR018) | Registrar Nuevo Cliente | Como cliente,<br>Cuando hago clic en el botón de registro<br>Dado que la aplicación muestra en pantalla el mensaje: "Comunicación no disponible. Intente más tarde"<br>Yo quiero tener la posibilidad de realizar un nuevo intento<br>Para tomar la decisión de continuar o desistir del proceso de registro<br>Esto debe suceder en máximo 1 segundo |
 | [ASR019](ASR019) | Consultar Precio Insumo Quirúrgico| Como operario de bodega,<br>Cuando haga clic en consultar precio de insumos quirúrgicos de una bodega específica<br>Dado que la plataforma opera normalmente pero se están presentando lentitud en la respuesta al consultar otras bodegas<br>Yo quiero saber el precio actual del producto<br>Para generar un informe de costos a mi jefe<br>Esto debe suceder en menos de 3 segundos |
 | [ASR020](ASR020) | Generar alertas automáticas por operación sospechosa| Como usuario del sistema, <br>Cuando ocurra una operación sospechosa, <br>Dado que el sistema está en operación normal, <br>Yo quiero que se genere una alerta automática <br>Para notificarme y tomar acciones preventivas. <br>Esto debe suceder en menos de 2 segundos.|
-
+| [ASR021](ASR021) | Generar alertas automáticas por operación sospechosa| Como usuario del sistema, <br>Cuando ocurra una operación sospechosa, <br>Dado que el sistema está en operación normal, <br>Yo quiero que se genere una alerta automática <br>Para notificarme y tomar acciones preventivas. <br>Esto debe suceder en menos de 2 segundos.|
+| [ASR022](ASR022) | Generar alertas automáticas por operación sospechosa| Como usuario del sistema, <br>Cuando ocurra una operación sospechosa, <br>Dado que el sistema está en operación normal, <br>Yo quiero que se genere una alerta automática <br>Para notificarme y tomar acciones preventivas. <br>Esto debe suceder en menos de 2 segundos.|
 
 
 
