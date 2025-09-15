@@ -19,5 +19,4 @@
 | Identificador          | Nombre                                             |
 |------------------------|----------------------------------------------------|
 | [ASR020](ASR020)       |Suplantación en la Consulta del Historial de Pedidos|
-| [ASR020](ASR022)       |Alteración de Evidencias de Devoluciones            |
-
+| [ASR022](ASR022)       |Alteración de Evidencias de Devoluciones            |2
