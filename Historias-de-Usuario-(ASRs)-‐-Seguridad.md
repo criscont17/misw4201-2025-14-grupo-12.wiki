@@ -14,3 +14,10 @@
 | [ASR022](ASR022)| Alteración de Evidencias de Devoluciones | **Como** cliente institucional autorizado <br> **Cuando** consulto un registro de devolución o no conformidad <br> **Dado que** el sistema opera normalmente <br> **Yo quiero** ser la única persona que pueda modificar la fotografía y comentario detallado <br> **Para** aportar mayor claridad en la evidencia y facilitar la resolución del caso <br>  **Esto** debe suceder el 100% de las veces.|
 | [ASR023](ASR023)| Repudio de Devoluciones e Inconformidades | **Como** cliente institucional autorizado <br> **Cuando** reporto una devolución o inconformidad <br> **Dado que** el sistema opera normalmente <br> **Yo quiero** que el sistema guarde la evidencia inmutable del reporte y sea solo accesible por mí <br> **Para** evitar que yo como cliente u otros clientes puedan negar haber realizado la reclamación <br>  **Esto** debe suceder el 100% de las veces.|
 | [ASR024](ASR024)| Repudio en Cambios de Estado de Pedidos | **Como** cliente institucional autorizado <br> **Cuando** se actualice el estado de un pedido <br> **Dado que** el sistema opera normalmente <br> **Yo quiero** guardar un log de cambios de estado del pedido <br> **Para** evitar que puedan negar haber realizado un cambio de estado <br>  **Esto** debe suceder el 100% de las veces.|
+
+## Historias de Usuario (ASRs) - Priorizados
+| Identificador          | Nombre                                             |
+|------------------------|----------------------------------------------------|
+| [ASR020](ASR020)       |Suplantación en la Consulta del Historial de Pedidos|
+| [ASR020](ASR022)       |Alteración de Evidencias de Devoluciones            |
+
